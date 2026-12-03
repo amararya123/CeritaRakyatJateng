@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cerita Rakyat Jawa Tengah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-kipas.png" alt=""><span>Cerita Rakyat<br>Jawa Tengah</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu">☰</button>
+      <nav id="nav" class="nav" aria-label="Menu utama">
+        <a href="index.html" class="active" aria-current="page">Beranda</a>
+        <a href="katalog.html">Katalog Cerita</a>
+        <a href="tentang.html">Tentang</a>
+        <form class="search" action="katalog.html" role="search">
+          <input type="search" name="q" placeholder="Cari cerita..." aria-label="Cari cerita">
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-text">
+        <p>Selamat Datang di</p>
+        <h1>Cerita Rakyat Jawa Tengah</h1>
+        <p class="lead">Jelajahi berbagai kisah legenda dan cerita rakyat dari tanah Jawa Tengah yang penuh makna dan nilai kehidupan.</p>
+        <a class="btn" href="katalog.html">Jelajahi Katalog →</a>
+      </div>
+      <img class="hero-photo" src="images/borobudur.jpg" alt="">
+    </section>
+    <section class="section container">
+      <h2>Cerita Pilihan</h2>
+      <div class="grid" id="featured-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cerita Rakyat Jawa Tengah.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
