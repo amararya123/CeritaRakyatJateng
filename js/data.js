@@ -76,7 +76,7 @@ var stories = [
     daerah: "Kabupaten Grobogan",
     kategori: "Sejarah",
     hue: 20,
-    poster: "images/poster/ki ageng selo.jpg",
+    poster: "images/poster/Ki Ageng Selo.jpg",
     awal: [
       "Ki Ageng Selo hidup di Desa Selo, yang kini termasuk Kabupaten Grobogan. Ia dikenal sebagai petani yang tekun sekaligus orang alim. Meski dipercaya sebagai leluhur raja-raja Mataram, ia hidup sederhana dan lebih senang mengurus sawah serta mengajar penduduk desa.",
       "Orang-orang menghormatinya karena ia sering membantu, menasihati, dan mengajarkan kebaikan. Ia dikenal sakti, tetapi tidak pernah menyombongkan diri. Dalam banyak cerita, Ki Ageng Selo digambarkan sebagai orang yang selalu tenang menghadapi apa pun."
