@@ -37,7 +37,6 @@
     });
   });
 
-  // Isi pencarian dari kotak cari di header (?q=...)
   state.query = new URLSearchParams(window.location.search).get("q") || "";
   searchInput.value = state.query;
   render();
